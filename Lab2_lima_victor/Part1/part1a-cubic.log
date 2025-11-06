@@ -1,0 +1,8 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+
+--- Resultados de Goodput (TcpCubic, 1 fluxos) ---
+Fluxo 0 (Porta 8080): 851958 bps
+///////////////////////////////////////////

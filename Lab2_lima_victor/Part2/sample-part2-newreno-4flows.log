@@ -1,0 +1,9 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+
+--- Resultados de Goodput (TcpNewReno, 4 fluxos, Run 0) ---
+Avg Goodput (dest1 - 0.01ms): 309752 bps
+Avg Goodput (dest2 - 50ms): 140150 bps
+------------------------------------------
